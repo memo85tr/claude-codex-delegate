@@ -1,0 +1,2 @@
+{ "name": "codex-delegate", "owner": { "name": "memo85tr" },
+  "plugins": [ { "name": "codex-delegate", "source": "./", "description": "Reminds Claude Code to delegate chores to Codex CLI and counts codex exec calls." } ] }

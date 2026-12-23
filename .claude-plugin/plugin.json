@@ -1,0 +1,3 @@
+{ "name": "codex-delegate", "version": "0.1.0",
+  "description": "Reminds Claude Code to hand chores (docs, lists, bulk edits) to Codex CLI, and counts codex exec calls.",
+  "author": { "name": "memo85tr" }, "license": "MIT" }
